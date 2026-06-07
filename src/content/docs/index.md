@@ -1,25 +1,15 @@
 ---
-title: Welcome
-description: Your new docs site.
+title: Welcome to Banana Documentation
 ---
 
-This is your new docs site. Open the [MD Docs editor](https://mddocs-site.redbeach-67793768.westus3.azurecontainerapps.io) and ask the AI to make changes — they'll show up here after you publish.
+# Welcome to Banana Documentation
 
-## What's in this repo
+Bananas are a globally loved fruit that offers a host of benefits. This documentation site is dedicated to helping you explore everything about bananas in a fun and informative way.
 
-| File / folder | Purpose |
-| --- | --- |
-| `src/content/docs/` | Every page on the site. One markdown file per page. |
-| `astro.config.mjs` | Site title, navigation overrides, theme tweaks. |
-| `.github/workflows/deploy-pages.yml` | The GitHub Action that publishes to Pages on each push to `main`. |
+## Navigation
 
-## Next steps
+- **Getting Started**: Introduction to bananas and why they’re great.
+- **Choosing the Right Banana**: Find out how to select the best bananas.
+- **Banana Recipes**: Get inspired with banana dishes.
 
-1. Replace this welcome page with your own content.
-2. Add more pages — drop a `.md` file anywhere under `src/content/docs/`. Folders become collapsible sidebar groups.
-3. Customize the site title in `astro.config.mjs`.
-
-## Resources
-
-- [Starlight docs](https://starlight.astro.build/)
-- [Markdown frontmatter reference](https://starlight.astro.build/reference/frontmatter/)
+Dive into the world of bananas and enjoy your journey through sweet and nutritious knowledge!
