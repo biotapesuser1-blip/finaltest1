@@ -1,31 +1,19 @@
 ---
-title: Getting Started
-description: How to use this docs site.
+title: Getting Started with Bananas
 ---
 
-This template includes everything you need to ship a docs site to GitHub Pages.
+# Getting Started with Bananas
 
-## Editing pages
+Welcome to the banana documentation site! This guide will help you understand everything from selecting bananas at the store to storing them properly and enjoying their delicious benefits.
 
-Two options:
+## Why Bananas?
 
-- **AI editor (recommended)**: open the [MD Docs editor](https://mddocs-site.redbeach-67793768.westus3.azurecontainerapps.io), sign in, pick this repo, and edit any page with natural-language prompts.
-- **Directly on GitHub**: click any page in `src/content/docs/` here on GitHub and use the pencil-icon edit button.
+Bananas are one of the world’s most popular fruits due to their delightful taste, nutrient-rich profile, and convenient packaging. Packed with potassium, natural sugars, and fiber, they make a perfect snack for any occasion.
 
-## Adding pages
+## Topics to Explore
 
-Drop a new markdown file under `src/content/docs/`. Every file needs `title:` in YAML frontmatter at the top:
+1. **Choosing Bananas**: Learn how to pick the perfect banana depending on your needs—whether it’s ripe for immediate snacking or green for cooking.
+2. **Storage Tips**: Get advice for storing bananas to keep them fresh longer.
+3. **Recipes**: Discover creative ways to use bananas in smoothies, baking, and savory dishes.
 
-```md
----
-title: My new page
----
-
-Page content goes here.
-```
-
-Files in subfolders show up as collapsible groups in the sidebar.
-
-## Publishing
-
-Every push to `main` runs the `Deploy to GitHub Pages` Action and publishes the new build. Takes about 1–2 minutes.
+Explore further and become a banana expert!

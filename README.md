@@ -1,23 +1,17 @@
-# My Docs Site
+---
+title: Banana Documentation Site
+---
 
-A Starlight-powered documentation site that publishes to GitHub Pages.
+# Banana Documentation Site
 
-Edit pages with AI assistance at [MD Docs](https://mddocs-site.redbeach-67793768.westus3.azurecontainerapps.io).
+Welcome to the repository for the banana documentation site! Here, you'll find resources and guides to help you navigate all aspects of bananas, from selecting and storing to delicious recipes.
 
-## Local dev
+## Contents
 
-```bash
-npm install
-npm run dev    # → http://localhost:4321
-```
+- **Getting Started**: Learn why bananas are amazing and essential.
+- **Choosing Bananas**: Tips to find the perfect banana for your needs.
+- **Recipes**: Creative ways to incorporate bananas into your meals.
 
-## How publishing works
+## Contributing
 
-1. Edit pages (via the MD Docs editor, the GitHub web UI, or locally).
-2. Push to `main`.
-3. The `Deploy to GitHub Pages` Action builds with Starlight and publishes the result to GitHub Pages.
-4. Live in ~1–2 minutes at the URL configured in your repo's Settings → Pages.
-
-## Configuring the site URL
-
-When you enable GitHub Pages on this repo (Settings → Pages → Source: "GitHub Actions"), Pages will publish at `https://<your-username>.github.io/<this-repo-name>/`. Edit `astro.config.mjs` so `site` matches `https://<your-username>.github.io` and `base` matches `/<this-repo-name>`. (The MD Docs editor will offer to do this for you on first connection.)
+Feel free to submit changes or new ideas to enhance the banana documentation site. Together, let’s spread the love for bananas!
